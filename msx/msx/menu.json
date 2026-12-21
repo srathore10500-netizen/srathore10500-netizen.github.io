@@ -1,22 +1,9 @@
-
 {
-  "headline": "STUDYSTARK TV",
-  "menu": [
+  "items": [
     {
-      "label": "YouTube Test",
-      "data": {
-        "type": "pages",
-        "template": {
-          "type": "default",
-          "layout": "0,0,12,1"
-        },
-        "items": [
-          {
-            "title": "Test Video",
-            "action": "link:https://www.youtube.com/watch?v=jfKfPfyJRdk"
-          }
-        ]
-      }
+      "title": "YouTube Test",
+      "action": "video",
+      "url": "https://www.youtube.com/watch?v=jfKfPfyJRdk"
     }
   ]
 }
