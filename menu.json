@@ -1,23 +1,13 @@
-
-{
-  "headline": "STUDYSTARK TV",
-  "menu": [
+"data": {
+  "type": "pages",
+  "template": {
+    "type": "default",
+    "layout": "0,0,12,1"
+  },
+  "items": [
     {
-      "label": "Accountancy",
-      "data": {
-        "type": "list",
-        "pages": [
-          {
-            "items": [
-              {
-                "layout": "0,0,12,1",
-                "label": "Fundamentals of Partnership Accounting",
-                "action": "link:https://vidcloud.eu.org/#content/batch/67a369a90af17d7290ede6bf/subject/69859301f8a83ae8c4811430/topic/69d610c64a84c576dff0f130/subjectname/Accountancy/topicname/Fundamentals%20of%20Partnership%20Accounting"
-              }
-            ]
-          }
-        ]
-      }
+      "title": "Fundamentals of Partnership Accounting",
+      "action": "link:https://vidcloud.eu.org/"
     }
   ]
 }
