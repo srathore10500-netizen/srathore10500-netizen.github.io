@@ -1,20 +1,10 @@
 
 {
-  "name": "StudyStark",
+  "name": "Video Test",
   "items": [
     {
-      "name": "Accountancy",
-      "items": [
-        {
-          "name": "Fundamentals of Partnership Accounting",
-          "items": [
-            {
-              "name": "Lecture 1 - Sample Video",
-              "url": "https://www.w3schools.com/html/mov_bbb.mp4"
-            }
-          ]
-        }
-      ]
+      "name": "Sample Video",
+      "url": "https://www.w3schools.com/html/mov_bbb.mp4"
     }
   ]
 }
