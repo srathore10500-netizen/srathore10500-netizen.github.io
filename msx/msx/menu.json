@@ -1,9 +1,33 @@
 {
-  "items": [
+  "headline": "STUDYSTARK TV",
+  "menu": [
     {
-      "title": "YouTube Test",
-      "action": "video",
-      "url": "https://www.youtube.com/watch?v=jfKfPfyJRdk"
+      "label": "Accountancy",
+      "data": {
+        "type": "pages",
+        "template": {
+          "type": "default",
+          "layout": "0,0,12,1"
+        },
+        "items": [
+          {
+            "title": "Fundamentals of Partnership Accounting",
+            "data": {
+              "type": "pages",
+              "template": {
+                "type": "default",
+                "layout": "0,0,12,1"
+              },
+              "items": [
+                {
+                  "title": "Lecture 1 - Test Video",
+                  "action": "video:http://msx.benzac.de/media/video1.mp4"
+                }
+              ]
+            }
+          }
+        ]
+      }
     }
   ]
 }
