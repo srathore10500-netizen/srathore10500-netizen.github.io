@@ -1,22 +1,4 @@
-
 {
-  "headline": "STUDYSTARK TV",
-  "menu": [
-    {
-      "label": "Accountancy",
-      "data": {
-        "type": "pages",
-        "template": {
-          "type": "default",
-          "layout": "0,0,12,1"
-        },
-        "items": [
-          {
-            "title": "Admission of a Partner",
-            "action": "link:https://pwratna.akkistudyx.in/schedule-details?batchId=67a369a90af17d7290ede6bf&subjectId=69859301f8a83ae8c4811430&scheduleId=6a22eb81519b994ab5eba309&tap=video"
-          }
-        ]
-      }
-    }
-  ]
+  "title": "Nexus Study",
+  "action": "link:https://nexusstudy.cc.cd/app/b3a16cee-f5e6-4a6d-a685-3752e104da44"
 }
