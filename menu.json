@@ -1,8 +1,9 @@
+
 {
   "headline": "STUDYSTARK TV",
   "menu": [
     {
-      "label": "Accountancy",
+      "label": "YouTube Test",
       "data": {
         "type": "pages",
         "template": {
@@ -11,8 +12,8 @@
         },
         "items": [
           {
-            "title": "Fundamentals of Partnership Accounting",
-            "action": "link:https://vidcloud.eu.org/"
+            "title": "Test Video",
+            "action": "link:https://www.youtube.com/watch?v=jfKfPfyJRdk"
           }
         ]
       }
