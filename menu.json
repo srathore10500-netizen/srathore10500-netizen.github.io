@@ -22,6 +22,18 @@
                 {
                   "title": "Lecture 1 - Test Video",
                   "action": "video:http://msx.benzac.de/media/video1.mp4"
+                },
+                {
+                  "title": "Goodwill 04 - Capitalization Method",
+                  "action": "video:https://d1d34p8vz63oiq.cloudfront.net/8ed25cd9-1a4b-4452-a1a7-22defd223166/master.mpd"
+                },
+                {
+                  "title": "Balance Sheet Photo - 1",
+                  "action": "image:https://srathore10500-netizen.github.io/balance.jpg"
+                },
+                {
+                  "title": "Balance Sheet Photo - 2",
+                  "action": "image:https://srathore10500-netizen.github.io/Screenshot_2026-12-21-11-32-28-48_40deb401b9ffe8e1df2f1cc5ba480b12.jpg"
                 }
               ]
             }
