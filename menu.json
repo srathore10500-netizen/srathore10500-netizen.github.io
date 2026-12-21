@@ -1,4 +1,20 @@
+
 {
-  "title": "Nexus Study",
-  "action": "link:https://nexusstudy.cc.cd/app/b3a16cee-f5e6-4a6d-a685-3752e104da44"
+  "name": "StudyStark",
+  "items": [
+    {
+      "name": "Accountancy",
+      "items": [
+        {
+          "name": "Fundamentals of Partnership Accounting",
+          "items": [
+            {
+              "name": "Lecture 1 - Sample Video",
+              "url": "https://www.w3schools.com/html/mov_bbb.mp4"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
