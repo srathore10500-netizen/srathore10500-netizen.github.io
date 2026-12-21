@@ -1,10 +1,21 @@
-
 {
-  "name": "Video Test",
-  "items": [
+  "headline": "STUDYSTARK TV - VIDEO TEST",
+  "menu": [
     {
-      "name": "Sample Video",
-      "url": "https://www.w3schools.com/html/mov_bbb.mp4"
+      "label": "Sample Video",
+      "data": {
+        "type": "pages",
+        "template": {
+          "type": "default",
+          "layout": "0,0,12,1"
+        },
+        "items": [
+          {
+            "title": "Test MP4 Video",
+            "action": "video:https://www.w3schools.com/html/mov_bbb.mp4"
+          }
+        ]
+      }
     }
   ]
 }
