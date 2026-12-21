@@ -1,18 +1,20 @@
+
 {
   "headline": "STUDYSTARK TV",
   "menu": [
     {
       "label": "Accountancy",
       "data": {
-        "type": "pages",
-        "items": [
+        "type": "list",
+        "pages": [
           {
-            "title": "Fundamentals of Partnership Accounting",
-            "action": "link:https://vidcloud.eu.org/#content/batch/67a369a90af17d7290ede6bf/subject/69859301f8a83ae8c4811430/topic/69d610c64a84c576dff0f130/subjectname/Accountancy/topicname/Fundamentals%20of%20Partnership%20Accounting"
-          },
-          {
-            "title": "Lecture 1",
-            "action": "link:https://vidcloud.eu.org/play.php?batch_id=67a369a90af17d7290ede6bf&program_id=&subject_id=69859301f8a83ae8c4811430&topic_id=69d610c64a84c576dff0f130&video_id=69d647755a7d01128c9730eb&typeId=69d7a7059bd7e8668fc06de3&video_url=https%3A%2F%2Fd1d34p8vz63oiq.cloudfront.net%2F254dc380-73f7-4bb2-bdc0-d622ef418116%2Fmaster.mpd&video_name=Manish+mahajan+sir+new+batch+1st+class+09-04-2026&video_img=https%3A%2F%2Fstatic.pw.live%2F5eb393ee95fab7468a79d189%2FADMIN%2Fe8504c26-2cf4-4042-9685-da58e54ea601.png&video_type=new&play_type=Lecture"
+            "items": [
+              {
+                "layout": "0,0,12,1",
+                "label": "Fundamentals of Partnership Accounting",
+                "action": "link:https://vidcloud.eu.org/#content/batch/67a369a90af17d7290ede6bf/subject/69859301f8a83ae8c4811430/topic/69d610c64a84c576dff0f130/subjectname/Accountancy/topicname/Fundamentals%20of%20Partnership%20Accounting"
+              }
+            ]
           }
         ]
       }
