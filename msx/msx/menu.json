@@ -31,9 +31,10 @@
               ]
             }
           },
-          {
-            "title": "Hero MotoCorp - Financial Analysis",
-            "data": {
+         {
+  "title": "Hero MotoCorp - Financial Analysis",
+  "action": "content:data",
+  "data":  {
               "type": "pages",
               "template": {
                 "type": "default",
