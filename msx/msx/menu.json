@@ -95,6 +95,23 @@
           }
         ]
       }
+    },
+    {
+      "label": "My Videos",
+      "data": {
+        "type": "pages",
+        "template": {
+          "type": "default",
+          "layout": "0,0,12,1"
+        },
+        "items": [
+          {
+            "label": "Video 1",
+            "action": "video:https://www.image2url.com/r2/default/videos/1797953465020-60003252-7a13-4eed-96d3-33e3b6835e8c.mp4"
+          }
+        ]
+      }
     }
   ]
 }
+
