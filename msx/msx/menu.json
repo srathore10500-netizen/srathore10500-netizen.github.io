@@ -1,3 +1,4 @@
+
 {
   "headline": "STUDYSTARK TV",
   "menu": [
@@ -26,14 +27,66 @@
                 {
                   "title": "Goodwill 04 - Capitalization Method",
                   "action": "video:https://d1d34p8vz63oiq.cloudfront.net/8ed25cd9-1a4b-4452-a1a7-22defd223166/master.mpd"
+                }
+              ]
+            }
+          },
+          {
+            "title": "Hero MotoCorp - Financial Analysis",
+            "data": {
+              "type": "pages",
+              "template": {
+                "type": "default",
+                "layout": "0,0,12,1"
+              },
+              "items": [
+                {
+                  "title": "Page 1",
+                  "action": "image:https://srathore10500-netizen.github.io/msx/msx/hero_motocorp_page_01.jpg"
                 },
                 {
-                  "title": "Balance Sheet Photo - 1",
-                  "action": "image:https://srathore10500-netizen.github.io/balance.jpg"
+                  "title": "Page 2",
+                  "action": "image:https://srathore10500-netizen.github.io/msx/msx/hero_motocorp_page_02.jpg"
                 },
                 {
-                  "title": "Balance Sheet Photo - 2",
-                  "action": "image:https://srathore10500-netizen.github.io/Screenshot_2026-12-21-11-32-28-48_40deb401b9ffe8e1df2f1cc5ba480b12.jpg"
+                  "title": "Page 3",
+                  "action": "image:https://srathore10500-netizen.github.io/msx/msx/hero_motocorp_page_03.jpg"
+                },
+                {
+                  "title": "Page 4",
+                  "action": "image:https://srathore10500-netizen.github.io/msx/msx/hero_motocorp_page_04.jpg"
+                },
+                {
+                  "title": "Page 5",
+                  "action": "image:https://srathore10500-netizen.github.io/msx/msx/hero_motocorp_page_05.jpg"
+                },
+                {
+                  "title": "Page 6",
+                  "action": "image:https://srathore10500-netizen.github.io/msx/msx/hero_motocorp_page_06.jpg"
+                },
+                {
+                  "title": "Page 7",
+                  "action": "image:https://srathore10500-netizen.github.io/msx/msx/hero_motocorp_page_07.jpg"
+                },
+                {
+                  "title": "Page 8",
+                  "action": "image:https://srathore10500-netizen.github.io/msx/msx/hero_motocorp_page_08.jpg"
+                },
+                {
+                  "title": "Page 9",
+                  "action": "image:https://srathore10500-netizen.github.io/msx/msx/hero_motocorp_page_09.jpg"
+                },
+                {
+                  "title": "Page 10",
+                  "action": "image:https://srathore10500-netizen.github.io/msx/msx/hero_motocorp_page_10.jpg"
+                },
+                {
+                  "title": "Page 11",
+                  "action": "image:https://srathore10500-netizen.github.io/msx/msx/hero_motocorp_page_11.jpg"
+                },
+                {
+                  "title": "Page 12",
+                  "action": "image:https://srathore10500-netizen.github.io/msx/msx/hero_motocorp_page_12.jpg"
                 }
               ]
             }
