@@ -33,7 +33,7 @@
             }
           },
           {
-            "label": "HERO MOTOCORP - FINANCIAL ANALYSIS",
+            "label": "HERO MOTOCORP - OLD FINANCIAL ANALYSIS",
             "action": "content:data",
             "data": {
               "type": "pages",
@@ -92,6 +92,71 @@
                 }
               ]
             }
+          },
+          {
+            "label": "HERO MOTOCORP - UPDATED FINANCIAL ANALYSIS",
+            "action": "content:data",
+            "data": {
+              "type": "pages",
+              "template": {
+                "type": "default",
+                "layout": "0,0,12,1"
+              },
+              "items": [
+                {
+                  "label": "Page 1",
+                  "action": "image:https://srathore10500-netizen.github.io/msx/msx/hero-page-01.jpg"
+                },
+                {
+                  "label": "Page 2",
+                  "action": "image:https://srathore10500-netizen.github.io/msx/msx/hero-page-02.jpg"
+                },
+                {
+                  "label": "Page 3",
+                  "action": "image:https://srathore10500-netizen.github.io/msx/msx/hero-page-03.jpg"
+                },
+                {
+                  "label": "Page 4",
+                  "action": "image:https://srathore10500-netizen.github.io/msx/msx/hero-page-04.jpg"
+                },
+                {
+                  "label": "Page 5",
+                  "action": "image:https://srathore10500-netizen.github.io/msx/msx/hero-page-05.jpg"
+                },
+                {
+                  "label": "Page 6",
+                  "action": "image:https://srathore10500-netizen.github.io/msx/msx/hero-page-06.jpg"
+                },
+                {
+                  "label": "Page 7",
+                  "action": "image:https://srathore10500-netizen.github.io/msx/msx/hero-page-07.jpg"
+                },
+                {
+                  "label": "Page 8",
+                  "action": "image:https://srathore10500-netizen.github.io/msx/msx/hero-page-08.jpg"
+                },
+                {
+                  "label": "Page 9",
+                  "action": "image:https://srathore10500-netizen.github.io/msx/msx/hero-page-09.jpg"
+                },
+                {
+                  "label": "Page 10",
+                  "action": "image:https://srathore10500-netizen.github.io/msx/msx/hero-page-10.jpg"
+                },
+                {
+                  "label": "Page 11",
+                  "action": "image:https://srathore10500-netizen.github.io/msx/msx/hero-page-11.jpg"
+                },
+                {
+                  "label": "Page 12",
+                  "action": "image:https://srathore10500-netizen.github.io/msx/msx/hero-page-12.jpg"
+                },
+                {
+                  "label": "Page 13",
+                  "action": "image:https://srathore10500-netizen.github.io/msx/msx/hero-page-13.jpg"
+                }
+              ]
+            }
           }
         ]
       }
@@ -118,4 +183,5 @@
     }
   ]
 }
+
 
