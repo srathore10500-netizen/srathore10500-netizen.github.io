@@ -162,6 +162,127 @@
       }
     },
     {
+      "label": "ENGLISH PROJECT - THE LAST LESSON",
+      "action": "content:data",
+      "data": {
+        "type": "pages",
+        "template": {
+          "type": "default",
+          "layout": "0,0,12,1"
+        },
+        "items": [
+          {
+            "label": "Page 1",
+            "action": "image:https://srathore10500-netizen.github.io/msx/msx/page-01.jpg"
+          },
+          {
+            "label": "Page 2",
+            "action": "image:https://srathore10500-netizen.github.io/msx/msx/page-02.jpg"
+          },
+          {
+            "label": "Page 3",
+            "action": "image:https://srathore10500-netizen.github.io/msx/msx/page-03.jpg"
+          },
+          {
+            "label": "Page 4",
+            "action": "image:https://srathore10500-netizen.github.io/msx/msx/page-04.jpg"
+          },
+          {
+            "label": "Page 5",
+            "action": "image:https://srathore10500-netizen.github.io/msx/msx/page-05.jpg"
+          },
+          {
+            "label": "Page 6",
+            "action": "image:https://srathore10500-netizen.github.io/msx/msx/page-06.jpg"
+          },
+          {
+            "label": "Page 7",
+            "action": "image:https://srathore10500-netizen.github.io/msx/msx/page-07.jpg"
+          },
+          {
+            "label": "Page 8",
+            "action": "image:https://srathore10500-netizen.github.io/msx/msx/page-08.jpg"
+          },
+          {
+            "label": "Page 9",
+            "action": "image:https://srathore10500-netizen.github.io/msx/msx/page-09.jpg"
+          },
+          {
+            "label": "Page 10",
+            "action": "image:https://srathore10500-netizen.github.io/msx/msx/page-10.jpg"
+          },
+          {
+            "label": "Page 11",
+            "action": "image:https://srathore10500-netizen.github.io/msx/msx/page-11.jpg"
+          },
+          {
+            "label": "Page 12",
+            "action": "image:https://srathore10500-netizen.github.io/msx/msx/page-12.jpg"
+          },
+          {
+            "label": "Page 13",
+            "action": "image:https://srathore10500-netizen.github.io/msx/msx/page-13.jpg"
+          },
+          {
+            "label": "Page 14",
+            "action": "image:https://srathore10500-netizen.github.io/msx/msx/page-14.jpg"
+          },
+          {
+            "label": "Page 15",
+            "action": "image:https://srathore10500-netizen.github.io/msx/msx/page-15.jpg"
+          },
+          {
+            "label": "Page 16",
+            "action": "image:https://srathore10500-netizen.github.io/msx/msx/page-16.jpg"
+          },
+          {
+            "label": "Page 17",
+            "action": "image:https://srathore10500-netizen.github.io/msx/msx/page-17.jpg"
+          },
+          {
+            "label": "Page 18",
+            "action": "image:https://srathore10500-netizen.github.io/msx/msx/page-18.jpg"
+          },
+          {
+            "label": "Page 19",
+            "action": "image:https://srathore10500-netizen.github.io/msx/msx/page-19.jpg"
+          },
+          {
+            "label": "Page 20",
+            "action": "image:https://srathore10500-netizen.github.io/msx/msx/page-20.jpg"
+          },
+          {
+            "label": "Page 21",
+            "action": "image:https://srathore10500-netizen.github.io/msx/msx/page-21.jpg"
+          },
+          {
+            "label": "Page 22",
+            "action": "image:https://srathore10500-netizen.github.io/msx/msx/page-22.jpg"
+          },
+          {
+            "label": "Page 23",
+            "action": "image:https://srathore10500-netizen.github.io/msx/msx/page-23.jpg"
+          },
+          {
+            "label": "Page 24",
+            "action": "image:https://srathore10500-netizen.github.io/msx/msx/page-24.jpg"
+          },
+          {
+            "label": "Page 25",
+            "action": "image:https://srathore10500-netizen.github.io/msx/msx/page-25.jpg"
+          },
+          {
+            "label": "Page 26",
+            "action": "image:https://srathore10500-netizen.github.io/msx/msx/page-26.jpg"
+          },
+          {
+            "label": "Page 27",
+            "action": "image:https://srathore10500-netizen.github.io/msx/msx/page-27.jpg"
+          }
+        ]
+      }
+    },
+    {
       "label": "My Videos",
       "data": {
         "type": "pages",
@@ -183,5 +304,3 @@
     }
   ]
 }
-
-
