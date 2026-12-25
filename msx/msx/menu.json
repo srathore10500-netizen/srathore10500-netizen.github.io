@@ -1,138 +1,3 @@
-
-{
-  "headline": "STUDYSTARK TV",
-  "menu": [
-    {
-      "label": "Accountancy",
-      "data": {
-        "type": "pages",
-        "template": {
-          "type": "default",
-          "layout": "0,0,12,1"
-        },
-        "items": [
-          {
-            "label": "Fundamentals of Partnership Accounting",
-            "action": "content:data",
-            "data": {
-              "type": "pages",
-              "template": {
-                "type": "default",
-                "layout": "0,0,12,1"
-              },
-              "items": [
-                {
-                  "label": "Lecture 1 - Test Video",
-                  "action": "video:http://msx.benzac.de/media/video1.mp4"
-                },
-                {
-                  "label": "Goodwill 04 - Capitalization Method",
-                  "action": "video:https://d1d34p8vz63oiq.cloudfront.net/8ed25cd9-1a4b-4452-a1a7-22defd223166/master.mpd"
-                }
-              ]
-            }
-          },
-          {
-            "label": "HERO MOTOCORP - OLD FINANCIAL ANALYSIS",
-            "action": "content:data",
-            "data": {
-              "type": "pages",
-              "template": {
-                "type": "default",
-                "layout": "0,0,12,1"
-              },
-              "items": [
-                {
-                  "label": "Page 1",
-                  "action": "image:https://srathore10500-netizen.github.io/msx/msx/hero_motocorp_page_01.jpg"
-                },
-                {
-                  "label": "Page 2",
-                  "action": "image:https://srathore10500-netizen.github.io/msx/msx/hero_motocorp_page_02.jpg"
-                },
-                {
-                  "label": "Page 3",
-                  "action": "image:https://srathore10500-netizen.github.io/msx/msx/hero_motocorp_page_03.jpg"
-                },
-                {
-                  "label": "Page 4",
-                  "action": "image:https://srathore10500-netizen.github.io/msx/msx/hero_motocorp_page_04.jpg"
-                },
-                {
-                  "label": "Page 5",
-                  "action": "image:https://srathore10500-netizen.github.io/msx/msx/hero_motocorp_page_05.jpg"
-                },
-                {
-                  "label": "Page 6",
-                  "action": "image:https://srathore10500-netizen.github.io/msx/msx/hero_motocorp_page_06.jpg"
-                },
-                {
-                  "label": "Page 7",
-                  "action": "image:https://srathore10500-netizen.github.io/msx/msx/hero_motocorp_page_07.jpg"
-                },
-                {
-                  "label": "Page 8",
-                  "action": "image:https://srathore10500-netizen.github.io/msx/msx/hero_motocorp_page_08.jpg"
-                },
-                {
-                  "label": "Page 9",
-                  "action": "image:https://srathore10500-netizen.github.io/msx/msx/hero_motocorp_page_09.jpg"
-                },
-                {
-                  "label": "Page 10",
-                  "action": "image:https://srathore10500-netizen.github.io/msx/msx/hero_motocorp_page_10.jpg"
-                },
-                {
-                  "label": "Page 11",
-                  "action": "image:https://srathore10500-netizen.github.io/msx/msx/hero_motocorp_page_11.jpg"
-                },
-                {
-                  "label": "Page 12",
-                  "action": "image:https://srathore10500-netizen.github.io/msx/msx/hero_motocorp_page_12.jpg"
-                }
-              ]
-            }
-          },
-          {
-            "label": "HERO MOTOCORP - UPDATED FINANCIAL ANALYSIS",
-            "action": "content:data",
-            "data": {
-              "type": "pages",
-              "template": {
-                "type": "default",
-                "layout": "0,0,12,1"
-              },
-              "items": [
-                {
-                  "label": "Page 1",
-                  "action": "image:https://srathore10500-netizen.github.io/msx/msx/hero-page-01.jpg"
-                },
-                {
-                  "label": "Page 2",
-                  "action": "image:https://srathore10500-netizen.github.io/msx/msx/hero-page-02.jpg"
-                },
-                {
-                  "label": "Page 3",
-                  "action": "image:https://srathore10500-netizen.github.io/msx/msx/hero-page-03.jpg"
-                },
-                {
-                  "label": "Page 4",
-                  "action": "image:https://srathore10500-netizen.github.io/msx/msx/hero-page-04.jpg"
-                },
-                {
-                  "label": "Page 5",
-                  "action": "image:https://srathore10500-netizen.github.io/msx/msx/hero-page-05.jpg"
-                },
-                {
-                  "label": "Page 6",
-                  "action": "image:https://srathore10500-netizen.github.io/msx/msx/hero-page-06.jpg"
-                },
-                {
-                  "label": "Page 7",
-                  "action": "image:https://srathore10500-netizen.github.io/msx/msx/hero-page-07.jpg"
-                },
-                {
-
 {
   "headline": "STUDYSTARK TV",
   "menu": [
@@ -296,149 +161,7 @@
       }
     },
     {
-      "label": "ENGLISH PROJECT - THE LAST LESSON",
-      "action": "content:data",
-      "data": {
-        "type": "pages",
-        "template": {
-          "type": "default",
-          "layout": "0,0,12,1"
-        },
-        "items": [
-          {
-            "label": "Page 1",
-            "action": "image:https://srathore10500-netizen.github.io/msx/msx/page-01.jpg"
-          },
-          {
-            "label": "Page 2",
-            "action": "image:https://srathore10500-netizen.github.io/msx/msx/page-02.jpg"
-          },
-          {
-            "label": "Page 3",
-            "action": "image:https://srathore10500-netizen.github.io/msx/msx/page-03.jpg"
-          },
-          {
-            "label": "Page 4",
-            "action": "image:https://srathore10500-netizen.github.io/msx/msx/page-04.jpg"
-          },
-          {
-            "label": "Page 5",
-            "action": "image:https://srathore10500-netizen.github.io/msx/msx/page-05.jpg"
-          },
-          {
-            "label": "Page 6",
-            "action": "image:https://srathore10500-netizen.github.io/msx/msx/page-06.jpg"
-          },
-          {
-            "label": "Page 7",
-            "action": "image:https://srathore10500-netizen.github.io/msx/msx/page-07.jpg"
-          },
-          {
-            "label": "Page 8",
-            "action": "image:https://srathore10500-netizen.github.io/msx/msx/page-08.jpg"
-          },
-          {
-            "label": "Page 9",
-            "action": "image:https://srathore10500-netizen.github.io/msx/msx/page-09.jpg"
-          },
-          {
-            "label": "Page 10",
-            "action": "image:https://srathore10500-netizen.github.io/msx/msx/page-10.jpg"
-          },
-          {
-            "label": "Page 11",
-            "action": "image:https://srathore10500-netizen.github.io/msx/msx/page-11.jpg"
-          },
-          {
-            "label": "Page 12",
-            "action": "image:https://srathore10500-netizen.github.io/msx/msx/page-12.jpg"
-          },
-          {
-            "label": "Page 13",
-            "action": "image:https://srathore10500-netizen.github.io/msx/msx/page-13.jpg"
-          },
-          {
-            "label": "Page 14",
-            "action": "image:https://srathore10500-netizen.github.io/msx/msx/page-14.jpg"
-          },
-          {
-            "label": "Page 15",
-            "action": "image:https://srathore10500-netizen.github.io/msx/msx/page-15.jpg"
-          },
-          {
-            "label": "Page 16",
-            "action": "image:https://srathore10500-netizen.github.io/msx/msx/page-16.jpg"
-          },
-          {
-            "label": "Page 17",
-            "action": "image:https://srathore10500-netizen.github.io/msx/msx/page-17.jpg"
-          },
-          {
-            "label": "Page 18",
-            "action": "image:https://srathore10500-netizen.github.io/msx/msx/page-18.jpg"
-          },
-          {
-            "label": "Page 19",
-            "action": "image:https://srathore10500-netizen.github.io/msx/msx/page-19.jpg"
-          },
-          {
-            "label": "Page 20",
-            "action": "image:https://srathore10500-netizen.github.io/msx/msx/page-20.jpg"
-          },
-          {
-            "label": "Page 21",
-            "action": "image:https://srathore10500-netizen.github.io/msx/msx/page-21.jpg"
-          },
-          {
-            "label": "Page 22",
-            "action": "image:https://srathore10500-netizen.github.io/msx/msx/page-22.jpg"
-          },
-          {
-            "label": "Page 23",
-            "action": "image:https://srathore10500-netizen.github.io/msx/msx/page-23.jpg"
-          },
-          {
-            "label": "Page 24",
-            "action": "image:https://srathore10500-netizen.github.io/msx/msx/page-24.jpg"
-          },
-          {
-            "label": "Page 25",
-            "action": "image:https://srathore10500-netizen.github.io/msx/msx/page-25.jpg"
-          },
-          {
-            "label": "Page 26",
-            "action": "image:https://srathore10500-netizen.github.io/msx/msx/page-26.jpg"
-          },
-          {
-            "label": "Page 27",
-            "action": "image:https://srathore10500-netizen.github.io/msx/msx/page-27.jpg"
-          }
-        ]
-      }
-    },
-    {
-      "label": "My Videos",
-      "data": {
-        "type": "pages",
-        "template": {
-          "type": "default",
-          "layout": "0,0,12,1"
-        },
-        "items": [
-          {
-            "label": "Video 1",
-            "action": "video:https://www.image2url.com/r2/default/videos/1797953465020-60003252-7a13-4eed-96d3-33e3b6835e8c.mp4"
-          },
-          {
-            "label": "Video 2",
-            "action": "video:https://d1d34p8vz63oiq.cloudfront.net/8ed25cd9-1a4b-4452-a1a7-22defd223166/master.mpd"
-          }
-        ]
-      }
-    },
-    {
-      "label": "PHYSICAL EDUCATION - EXTRA LARGE",
-      "action": "content:data",
+      "label": "Physical Education",
       "data": {
         "type": "pages",
         "template": {
@@ -525,9 +248,238 @@
           {
             "label": "Page 10 - Part B",
             "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-10-B.jpg"
-          }
-        ]
-      }
-    }
-  ]
-}
+          },
+          {
+            "label": "Page 11 - Part A",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-11-A.jpg"
+          },
+          {
+            "label": "Page 11 - Part B",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-11-B.jpg"
+          },
+          {
+            "label": "Page 12 - Part A",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-12-A.jpg"
+          },
+          {
+            "label": "Page 12 - Part B",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-12-B.jpg"
+          },
+          {
+            "label": "Page 13 - Part A",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-13-A.jpg"
+          },
+          {
+            "label": "Page 13 - Part B",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-13-B.jpg"
+          },
+          {
+            "label": "Page 14 - Part A",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-14-A.jpg"
+          },
+          {
+            "label": "Page 14 - Part B",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-14-B.jpg"
+          },
+          {
+            "label": "Page 15 - Part A",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-15-A.jpg"
+          },
+          {
+            "label": "Page 15 - Part B",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-15-B.jpg"
+          },
+          {
+            "label": "Page 16 - Part A",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-16-A.jpg"
+          },
+          {
+            "label": "Page 16 - Part B",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-16-B.jpg"
+          },
+          {
+            "label": "Page 17 - Part A",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-17-A.jpg"
+          },
+          {
+            "label": "Page 17 - Part B",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-17-B.jpg"
+          },
+          {
+            "label": "Page 18 - Part A",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-18-A.jpg"
+          },
+          {
+            "label": "Page 18 - Part B",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-18-B.jpg"
+          },
+          {
+            "label": "Page 19 - Part A",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-19-A.jpg"
+          },
+          {
+            "label": "Page 19 - Part B",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-19-B.jpg"
+          },
+          {
+            "label": "Page 20 - Part A",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-20-A.jpg"
+          },
+          {
+            "label": "Page 20 - Part B",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-20-B.jpg"
+          },
+          {
+            "label": "Page 21 - Part A",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-21-A.jpg"
+          },
+          {
+            "label": "Page 21 - Part B",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-21-B.jpg"
+          },
+          {
+            "label": "Page 22 - Part A",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-22-A.jpg"
+          },
+          {
+            "label": "Page 22 - Part B",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-22-B.jpg"
+          },
+          {
+            "label": "Page 23 - Part A",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-23-A.jpg"
+          },
+          {
+            "label": "Page 23 - Part B",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-23-B.jpg"
+          },
+          {
+            "label": "Page 24 - Part A",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-24-A.jpg"
+          },
+          {
+            "label": "Page 24 - Part B",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-24-B.jpg"
+          },
+          {
+            "label": "Page 25 - Part A",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-25-A.jpg"
+          },
+          {
+            "label": "Page 25 - Part B",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-25-B.jpg"
+          },
+          {
+            "label": "Page 26 - Part A",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-26-A.jpg"
+          },
+          {
+            "label": "Page 26 - Part B",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-26-B.jpg"
+          },
+          {
+            "label": "Page 27 - Part A",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-27-A.jpg"
+          },
+          {
+            "label": "Page 27 - Part B",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-27-B.jpg"
+          },
+          {
+            "label": "Page 28 - Part A",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-28-A.jpg"
+          },
+          {
+            "label": "Page 28 - Part B",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-28-B.jpg"
+          },
+          {
+            "label": "Page 29 - Part A",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-29-A.jpg"
+          },
+          {
+            "label": "Page 29 - Part B",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-29-B.jpg"
+          },
+          {
+            "label": "Page 30 - Part A",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-30-A.jpg"
+          },
+          {
+            "label": "Page 30 - Part B",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-30-B.jpg"
+          },
+          {
+            "label": "Page 31 - Part A",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-31-A.jpg"
+          },
+          {
+            "label": "Page 31 - Part B",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-31-B.jpg"
+          },
+          {
+            "label": "Page 32 - Part A",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-32-A.jpg"
+          },
+          {
+            "label": "Page 32 - Part B",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-32-B.jpg"
+          },
+          {
+            "label": "Page 33 - Part A",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-33-A.jpg"
+          },
+          {
+            "label": "Page 33 - Part B",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-33-B.jpg"
+          },
+          {
+            "label": "Page 34 - Part A",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-34-A.jpg"
+          },
+          {
+            "label": "Page 34 - Part B",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-34-B.jpg"
+          },
+          {
+            "label": "Page 35 - Part A",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-35-A.jpg"
+          },
+          {
+            "label": "Page 35 - Part B",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-35-B.jpg"
+          },
+          {
+            "label": "Page 36 - Part A",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-36-A.jpg"
+          },
+          {
+            "label": "Page 36 - Part B",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-36-B.jpg"
+          },
+          {
+            "label": "Page 37 - Part A",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-37-A.jpg"
+          },
+          {
+            "label": "Page 37 - Part B",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-37-B.jpg"
+          },
+          {
+            "label": "Page 38 - Part A",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-38-A.jpg"
+          },
+          {
+            "label": "Page 38 - Part B",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-38-B.jpg"
+          },
+          {
+            "label": "Page 39 - Part A",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-39-A.jpg"
+          },
+          {
+            "label": "Page 39 - Part B",
+            "action": "image:https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-39-B.jpg"
+          },
+          {
+            "label": "Page 40
