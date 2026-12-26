@@ -1,9 +1,25 @@
+
 {
-  "name": "STUDYSTARK TV",
-  "items": [
+  "headline": "STUDYSTARK TV",
+  "menu": [
     {
-      "title": "PHYSICAL EDUCATION",
-      "image": "https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-01-A.jpg"
+      "icon": "image",
+      "label": "PE PHOTO TEST",
+      "data": {
+        "type": "pages",
+        "template": {
+          "type": "default",
+          "layout": "0,0,3,2",
+          "color": "msx-glass",
+          "imageFiller": "cover",
+          "action": "image:context"
+        },
+        "items": [
+          {
+            "image": "https://srathore10500-netizen.github.io/Studystark-tv/msx/pe/PE-Page-01-A.jpg"
+          }
+        ]
+      }
     }
   ]
 }
