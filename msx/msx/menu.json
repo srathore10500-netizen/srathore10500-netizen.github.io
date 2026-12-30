@@ -5,76 +5,82 @@
     {
       "icon": "image",
       "label": "PHYSICAL EDUCATION - COMPLETE",
-      "type": "pages",
-      "template": {
-        "type": "default",
-        "layout": "0,0,3,2",
-        "color": "msx-glass",
-        "imageFiller": "contain",
-        "action": "image:context"
-      },
-      "items": [
-        {"label":"PE Page 51-A","image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-51-A.jpg"},
-        {"label":"PE Page 51-B","image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-51-B.jpg"},
-        {"label":"PE Page 52-A","image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-52-A.jpg"},
-        {"label":"PE Page 52-B","image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-52-B.jpg"},
-        {"label":"PE Page 53-A","image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-53-A.jpg"},
-        {"label":"PE Page 53-B","image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-53-B.jpg"},
-        {"label":"PE Page 54-A","image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-54-A.jpg"},
-        {"label":"PE Page 54-B","image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-54-B.jpg"},
-        {"label":"PE Page 55-A","image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-55-A.jpg"},
-        {"label":"PE Page 55-B","image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-55-B.jpg"},
-        {"label":"PE Page 56-A","image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-56-A.jpg"},
-        {"label":"PE Page 56-B","image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-56-B.jpg"},
-        {"label":"PE Page 57-A","image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-57-A.jpg"},
-        {"label":"PE Page 57-B","image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-57-B.jpg"},
-        {"label":"PE Page 58-A","image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-58-A.jpg"},
-        {"label":"PE Page 58-B","image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-58-B.jpg"},
-        {"label":"PE Page 59-A","image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-59-A.jpg"},
-        {"label":"PE Page 59-B","image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-59-B.jpg"},
-        {"label":"PE Page 60-A","image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-60-A.jpg"},
-        {"label":"PE Page 60-B","image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-60-B.jpg"},
-        {"label":"PE Page 61-A","image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-61-A.jpg"},
-        {"label":"PE Page 61-B","image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-61-B.jpg"},
-        {"label":"PE Page 62-A","image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-62-A.jpg"},
-        {"label":"PE Page 62-B","image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-62-B.jpg"},
-        {"label":"PE Page 63-A","image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-63-A.jpg"},
-        {"label":"PE Page 63-B","image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-63-B.jpg"},
-        {"label":"PE Page 64-A","image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-64-A.jpg"},
-        {"label":"PE Page 64-B","image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-64-B.jpg"},
-        {"label":"PE Page 65-A","image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-65-A.jpg"},
-        {"label":"PE Page 65-B","image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-65-B.jpg"}
-      ]
+      "data": {
+        "type": "pages",
+        "template": {
+          "type": "default",
+          "layout": "0,0,3,2",
+          "color": "msx-glass",
+          "imageFiller": "contain",
+          "action": "image:context"
+        },
+        "items": [
+          {"image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-51-A.jpg"},
+          {"image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-51-B.jpg"},
+          {"image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-52-A.jpg"},
+          {"image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-52-B.jpg"},
+          {"image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-53-A.jpg"},
+          {"image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-53-B.jpg"},
+          {"image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-54-A.jpg"},
+          {"image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-54-B.jpg"},
+          {"image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-55-A.jpg"},
+          {"image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-55-B.jpg"},
+          {"image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-56-A.jpg"},
+          {"image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-56-B.jpg"},
+          {"image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-57-A.jpg"},
+          {"image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-57-B.jpg"},
+          {"image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-58-A.jpg"},
+          {"image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-58-B.jpg"},
+          {"image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-59-A.jpg"},
+          {"image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-59-B.jpg"},
+          {"image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-60-A.jpg"},
+          {"image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-60-B.jpg"},
+          {"image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-61-A.jpg"},
+          {"image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-61-B.jpg"},
+          {"image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-62-A.jpg"},
+          {"image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-62-B.jpg"},
+          {"image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-63-A.jpg"},
+          {"image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-63-B.jpg"},
+          {"image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-64-A.jpg"},
+          {"image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-64-B.jpg"},
+          {"image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-65-A.jpg"},
+          {"image":"https://srathore10500-netizen.github.io/msx/msx/PE-Page-65-B.jpg"}
+        ]
+      }
     },
     {
       "icon": "movie",
       "label": "VIDEO LECTURES",
-      "type": "pages",
-      "template": {
-        "type": "default",
-        "layout": "0,0,12,1"
-      },
-      "items": [
-        {
-          "label": "Video 1",
-          "action": "video:https://srathore10500-netizen.github.io/videos/video1.mp4"
-        }
-      ]
+      "data": {
+        "type": "pages",
+        "template": {
+          "type": "default",
+          "layout": "0,0,12,1"
+        },
+        "items": [
+          {
+            "label": "Video 1",
+            "action": "video:https://srathore10500-netizen.github.io/videos/video1.mp4"
+          }
+        ]
+      }
     },
     {
       "icon": "description",
       "label": "CBSE SAMPLE PAPERS 2026-27",
-      "type": "pages",
-      "template": {
-        "type": "default",
-        "layout": "0,0,12,1"
-      },
-      "items": [
-        {
-          "label": "ACCOUNTANCY - SAMPLE PAPER 2026-27",
-          "action": "link:https://cbse.online/class-12/accountancy/paper12.pdf"
-        }
-      ]
+      "data": {
+        "type": "pages",
+        "template": {
+          "type": "default",
+          "layout": "0,0,12,1"
+        },
+        "items": [
+          {
+            "label": "ACCOUNTANCY - SAMPLE PAPER 2026-27",
+            "action": "link:https://cbse.online/class-12/accountancy/paper12.pdf"
+          }
+        ]
+      }
     }
   ]
 }
