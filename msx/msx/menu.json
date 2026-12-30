@@ -184,4 +184,8 @@
     }
   ]
 }
-
+{
+  "icon": "description",
+  "label": "ACCOUNTANCY - SAMPLE PAPER 2026-27",
+  "action": "link:https://cbse.online/class-12/accountancy/paper12.pdf"
+}
