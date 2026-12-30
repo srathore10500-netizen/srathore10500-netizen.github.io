@@ -1,3 +1,4 @@
+
 {
   "headline": "STUDYSTARK TV - PHYSICAL EDUCATION",
   "menu": [
@@ -152,7 +153,10 @@
       "label": "VIDEO LECTURES",
       "data": {
         "type": "pages",
-        "template": { "type": "default", "layout": "0,0,12,1" },
+        "template": {
+          "type": "default",
+          "layout": "0,0,12,1"
+        },
         "items": [
           {
             "label": "Video 1",
@@ -160,6 +164,24 @@
           }
         ]
       }
+    },
+    {
+      "icon": "file-pdf",
+      "label": "CBSE SAMPLE PAPERS 2026-27",
+      "data": {
+        "type": "pages",
+        "template": {
+          "type": "default",
+          "layout": "0,0,12,1"
+        },
+        "items": [
+          {
+            "label": "ACCOUNTANCY - SAMPLE PAPER",
+            "action": "link:https://cbseacademic.nic.in/web_material/SQP/ClassXII_2026_27/Accountancy-SQP.pdf"
+          }
+        ]
+      }
     }
   ]
 }
+
